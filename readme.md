@@ -1,3 +1,10 @@
+# Proje Hakkında
+
+Bir yazılım eğitim platformu için web sayfası tasarımı oluşturdum. Header, navigasyon menüsü, tanıtım alanı, kurs kartları ve footer bölümlerini HTML ve CSS ile düzenledim.
+
+
+
+
 # Wireframe: Code2Work Sayfası
 
 Code2Work yeni web sayfası için bazı taslaklar hazırlamış. Bunlardan birini koda dökmeni istiyor.
