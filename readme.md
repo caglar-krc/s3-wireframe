@@ -1,4 +1,4 @@
-# Proje Hakkında
+# PROJE HAKKINDA
 
 Bir yazılım eğitim platformu için web sayfası tasarımı oluşturdum. Header, navigasyon menüsü, tanıtım alanı, kurs kartları ve footer bölümlerini HTML ve CSS ile düzenledim.
 
